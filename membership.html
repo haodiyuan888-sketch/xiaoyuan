@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小源杂货铺 - 会员</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">小源杂货铺</a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="restaurants.html">附近商家</a>
+      <a class="active" href="membership.html">会员</a>
+      <a href="orders.html" data-requires-user>订单</a>
+      <a href="admin.html" data-admin-link>管理端</a>
+      <a href="login.html" data-auth-link>登录</a>
+    </nav>
+  </header>
+
+  <main class="page member-page">
+    <section class="member-hero">
+      <p class="eyebrow">小源会员</p>
+      <h1>开通后每单更省</h1>
+      <p>享受会员价、免配送费券、退款优先处理和生日礼包。演示版会用本地数据记录会员状态。</p>
+      <div class="member-price">¥9.9<span>/月</span></div>
+      <button class="button primary" type="button" id="joinMember">微信扫码开通会员</button>
+      <p class="form-message" id="memberMessage"></p>
+    </section>
+    <aside class="checkout">
+      <h2>微信扫码付费</h2>
+      <img class="qr-image big" src="wechat-pay.png" alt="微信会员收款码">
+      <p class="empty-state">使用微信扫码付款，演示中点击按钮即可完成开通。</p>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

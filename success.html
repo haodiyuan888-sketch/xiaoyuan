@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小源杂货铺 - 下单成功</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">小源杂货铺</a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="restaurants.html">附近商家</a>
+      <a href="membership.html" data-requires-user>会员</a>
+      <a href="orders.html" data-requires-user>订单</a>
+      <a href="admin.html" data-admin-link>管理端</a>
+      <a href="login.html" data-auth-link>登录</a>
+    </nav>
+  </header>
+
+  <main class="success-page">
+    <section class="success-panel">
+      <span class="success-icon">✓</span>
+      <h1>订单已提交</h1>
+      <p>骑手正在取货，预计 18-35 分钟送达。可在订单页查看进度或申请退款。</p>
+      <div class="success-actions">
+        <a class="button primary" href="restaurants.html">继续闪购</a>
+        <a class="button" href="orders.html">查看订单</a>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

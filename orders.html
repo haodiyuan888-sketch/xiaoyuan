@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小源杂货铺 - 订单</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">小源杂货铺</a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="restaurants.html">附近商家</a>
+      <a href="membership.html" data-requires-user>会员</a>
+      <a class="active" href="orders.html">订单</a>
+      <a href="admin.html" data-admin-link>管理端</a>
+      <a href="login.html" data-auth-link>登录</a>
+    </nav>
+  </header>
+
+  <main class="page order-page">
+    <section>
+      <p class="eyebrow">购物车</p>
+      <h1>确认订单</h1>
+      <div class="order-card" id="cartBox"></div>
+      <div class="history-block">
+        <h2>我的订单</h2>
+        <div class="history-list" id="orderHistory"></div>
+      </div>
+    </section>
+    <aside class="checkout">
+      <h2>配送与微信支付</h2>
+      <label>联系人<input id="receiverName" type="text" value="王先生"></label>
+      <label>手机号<input id="receiverPhone" type="text" value="138 0000 0000"></label>
+      <label>地址<input id="receiverAddress" type="text" value="上海市浦东新区世纪大道 100 号"></label>
+      <div class="pay-methods">
+        <label><input name="payMethod" type="radio" value="微信扫码支付" checked> 微信扫码支付</label>
+        <label><input name="payMethod" type="radio" value="余额支付"> 余额支付</label>
+      </div>
+      <img class="qr-image" src="wechat-pay.png" alt="微信收款码">
+      <button class="button primary full" type="button" id="submitOrder">微信扫码并提交订单</button>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

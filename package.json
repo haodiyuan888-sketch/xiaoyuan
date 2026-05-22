@@ -1,0 +1,14 @@
+{
+  "name": "xiaoyuan-grocery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小源杂货铺即时零售平台",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "mysql2": "^3.9.7"
+  }
+}

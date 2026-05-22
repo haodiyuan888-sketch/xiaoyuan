@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小源杂货铺 - 登录</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">小源杂货铺</a>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="restaurants.html">附近商家</a>
+      <a href="membership.html" data-requires-user>会员</a>
+      <a href="orders.html" data-requires-user>订单</a>
+      <a href="admin.html" data-admin-link>管理端</a>
+      <a class="active" href="login.html">登录</a>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <form class="auth-card" id="authForm">
+      <p class="eyebrow">用户模式 / 管理员模式</p>
+      <h1>账号登录</h1>
+      <div class="mode-switch">
+        <button class="active" type="button" data-mode="user">用户</button>
+        <button type="button" data-mode="admin">管理员</button>
+      </div>
+      <div class="mode-switch user-actions">
+        <button class="active" type="button" data-auth-mode="login">登录</button>
+        <button type="button" data-auth-mode="register">注册</button>
+      </div>
+      <label><span id="accountLabel">手机号</span><input id="accountInput" type="text" placeholder="请输入手机号"></label>
+      <label>密码<input id="passwordInput" type="password" placeholder="请输入密码"></label>
+      <p class="form-message" id="authMessage"></p>
+      <button class="button primary full" type="submit">确认</button>
+      <a class="text-link" href="restaurants.html">先去逛逛</a>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

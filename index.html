@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小源杂货铺 - 首页</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">小源杂货铺</a>
+    <nav class="nav">
+      <a class="active" href="index.html">首页</a>
+      <a href="restaurants.html">附近商家</a>
+      <a href="membership.html" data-requires-user>会员</a>
+      <a href="orders.html" data-requires-user>订单</a>
+      <a href="admin.html" data-admin-link>管理端</a>
+      <a href="login.html" data-auth-link>登录</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">附近三公里 · 快速送达</p>
+        <h1>万物到家，快一点也省一点</h1>
+        <p>聚合美食、超市便利、生鲜果蔬、药品、鲜花、数码和服饰百货，红包、会员券、扫码支付一次配齐。</p>
+        <div class="search-box">
+          <input type="text" placeholder="搜索牛奶、感冒药、鲜花、充电器">
+          <a class="button primary" href="restaurants.html">立即闪购</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <strong>新人礼</strong>
+        <span>满 39 减 12</span>
+        <p>会员再享免配送费券</p>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="category-grid icon-grid" id="homeCategories"></div>
+    </section>
+
+    <section class="section deals-band">
+      <div>
+        <p class="eyebrow">小源会员</p>
+        <h2>开通会员，天天领券</h2>
+        <p>每月配送券、专属折扣、会员价商品和售后优先处理。</p>
+      </div>
+      <a class="button primary" href="membership.html" data-requires-user>加入会员</a>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <h2>附近爆款商家</h2>
+        <a href="restaurants.html">查看全部</a>
+      </div>
+      <div class="restaurant-grid" id="featuredShops"></div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 小源杂货铺 · 即时零售演示平台</footer>
+  <script src="app.js"></script>
+</body>
+</html>
